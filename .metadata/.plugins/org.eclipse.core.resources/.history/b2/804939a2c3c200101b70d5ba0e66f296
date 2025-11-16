@@ -1,0 +1,5 @@
+package com.Ecommerce.GenericLib;
+
+public interface IAutoConstant {
+
+}

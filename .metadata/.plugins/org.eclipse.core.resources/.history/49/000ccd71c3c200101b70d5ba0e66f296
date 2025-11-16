@@ -1,0 +1,13 @@
+package com.Ecommerce.LoginFunctionality;
+
+import com.Ecommerce.GenericLib.FileUtility;
+
+public class LoginTest {
+	
+	public static void main(String[] args) {
+		
+		FileUtility file = new FileUtility();
+		file.readDataFromProperty("./src/main/resources/TestData/Data.properties", null)
+	}
+
+}

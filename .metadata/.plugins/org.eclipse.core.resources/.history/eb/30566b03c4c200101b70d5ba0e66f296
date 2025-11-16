@@ -1,0 +1,28 @@
+package com.Ecommerce.GenericLib;
+
+import java.io.FileNotFoundException;
+
+import org.testng.Reporter;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeSuite;
+import org.testng.annotations.BeforeTest;
+
+public class BaseTest implements IAutoConstant {
+
+	public FileUtility f = new FileUtility();
+
+	@BeforeSuite
+	public void connectingServer() {
+		Reporter.log("server connected successfully✅", true);
+	}
+
+	@BeforeTest
+	public void connectingDatabase() {
+		Reporter.log("database connected successfully✅", true);
+	}
+
+	@BeforeClass
+	public void setUp() {
+		f.readDataFromProperty(PROPPATH, null)
+	}
+}

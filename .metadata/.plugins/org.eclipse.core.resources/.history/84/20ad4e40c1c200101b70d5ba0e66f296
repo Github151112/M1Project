@@ -1,0 +1,21 @@
+package com.Ecommerce.GenericLib;
+
+
+import org.testng.Reporter;
+import org.testng.annotations.BeforeSuite;
+import org.testng.annotations.BeforeTest;
+
+public class BaseTest {
+
+	@BeforeSuite
+	public void connectingServer() {
+		Reporter.log("server connected successfully✅");
+	}
+	
+	@BeforeTest
+	public void connectingDatabase()
+	{
+		Reporter.log("database connected successfully");
+	}
+
+}

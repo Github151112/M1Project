@@ -1,0 +1,21 @@
+package com.Ecommerce.GenericLib;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+public class FileUtility {
+
+	FileInputStream file;
+	
+	public void readDataFromProperty(String filePath)
+
+	{
+		try {
+			FileInputStream file = new FileInputStream(filePath);
+		} catch (FileNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}

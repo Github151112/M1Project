@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[server connected successfully✅]]>
+    </line>
+    <line>
+      <![CDATA[database connected successfully✅]]>
+    </line>
+    <line>
+      <![CDATA[✅ chrome launched sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[test script executed sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[✅Browser closed sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[database closed successfully✅]]>
+    </line>
+    <line>
+      <![CDATA[server closed successfully✅]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-11-16T14:00:23 IST" name="Default suite" finished-at="2025-11-16T14:00:31 IST" duration-ms="7699">
+    <groups>
+    </groups>
+    <test started-at="2025-11-16T14:00:23 IST" name="Default test" finished-at="2025-11-16T14:00:31 IST" duration-ms="7699">
+      <class name="com.Ecommerce.RegisterFunctionality.RegisterTest">
+        <test-method is-config="true" signature="connectingServer()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:23 IST" name="connectingServer" finished-at="2025-11-16T14:00:23 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[server connected successfully✅]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectingServer -->
+        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:23 IST" name="connectingDatabase" finished-at="2025-11-16T14:00:23 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[database connected successfully✅]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectingDatabase -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:23 IST" name="setUp" finished-at="2025-11-16T14:00:31 IST" duration-ms="7205" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[✅ chrome launched sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="register()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:31 IST" name="register" finished-at="2025-11-16T14:00:31 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[test script executed sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:31 IST" name="tearDown" finished-at="2025-11-16T14:00:31 IST" duration-ms="376" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[✅Browser closed sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="closingDatabase()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:31 IST" name="closingDatabase" finished-at="2025-11-16T14:00:31 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[database closed successfully✅]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closingDatabase -->
+        <test-method is-config="true" signature="closingServer()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:31 IST" name="closingServer" finished-at="2025-11-16T14:00:31 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[server closed successfully✅]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closingServer -->
+      </class> <!-- com.Ecommerce.RegisterFunctionality.RegisterTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

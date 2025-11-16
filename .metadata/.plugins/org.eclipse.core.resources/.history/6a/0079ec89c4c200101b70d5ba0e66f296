@@ -1,0 +1,42 @@
+package com.Ecommerce.GenericLib;
+
+import java.io.FileNotFoundException;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.bidi.module.Browser;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.testng.Reporter;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeSuite;
+import org.testng.annotations.BeforeTest;
+
+public class BaseTest implements IAutoConstant {
+
+	public FileUtility f = new FileUtility();
+	WebDriver driver;
+
+	@BeforeSuite
+	public void connectingServer() {
+		Reporter.log("server connected successfully✅", true);
+	}
+
+	@BeforeTest
+	public void connectingDatabase() {
+		Reporter.log("database connected successfully✅", true);
+	}
+
+	@BeforeClass
+	public void setUp() {
+		String browser = f.readDataFromProperty(PROPPATH, "browser");
+		switch (browser) {
+		case "chrome": driver = new ChromeDriver();break;
+		case "firefox": driver = new FirefoxDriver();break;
+		case "edge": driver = new EdgeDriver();break;
+		
+		default:
+			break;
+		}
+	}
+}

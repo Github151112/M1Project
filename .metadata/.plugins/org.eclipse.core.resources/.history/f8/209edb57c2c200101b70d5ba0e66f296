@@ -1,0 +1,12 @@
+package com.Ecommerce.GenericLib;
+
+import java.io.FileInputStream;
+
+public class FileUtility {
+	
+	public void readDataFromProperty(String filePath)
+	{
+		FileInputStream file = new FileInputStream(filepath);
+	}
+
+}

@@ -1,0 +1,15 @@
+package com.Ecommerce.GenericLib;
+
+import org.openqa.selenium.WebDriver;
+
+public class WebDriverUtility {
+
+	public void maximizeWindow(WebDriver driver) {
+		driver.manage().window().maximize();
+	}
+
+	public void implicitWait() {
+
+	}
+
+}

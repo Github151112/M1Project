@@ -1,0 +1,10 @@
+package com.Ecommerce.GenericLib;
+
+public class FileUtility {
+	
+	public void readDataFromProperty()
+	{
+		
+	}
+
+}
