@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
     <line>
       <![CDATA[server connected successfully✅]]>
@@ -11,9 +11,6 @@
       <![CDATA[✅ chrome launched sucessfully]]>
     </line>
     <line>
-      <![CDATA[test script executed sucessfully]]>
-    </line>
-    <line>
       <![CDATA[✅Browser closed sucessfully]]>
     </line>
     <line>
@@ -23,61 +20,314 @@
       <![CDATA[server closed successfully✅]]>
     </line>
   </reporter-output>
-  <suite started-at="2025-11-16T14:00:23 IST" name="Default suite" finished-at="2025-11-16T14:00:31 IST" duration-ms="7699">
+  <suite started-at="2025-11-29T15:11:53 IST" name="Default suite" finished-at="2025-11-29T15:12:39 IST" duration-ms="45940">
     <groups>
     </groups>
-    <test started-at="2025-11-16T14:00:23 IST" name="Default test" finished-at="2025-11-16T14:00:31 IST" duration-ms="7699">
-      <class name="com.Ecommerce.RegisterFunctionality.RegisterTest">
-        <test-method is-config="true" signature="connectingServer()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:23 IST" name="connectingServer" finished-at="2025-11-16T14:00:23 IST" duration-ms="20" status="PASS">
+    <test started-at="2025-11-29T15:11:53 IST" name="Default test" finished-at="2025-11-29T15:12:39 IST" duration-ms="45940">
+      <class name="com.Ecommerce.RegisterFunctionality.RegisterTest3">
+        <test-method is-config="true" signature="connectingServer()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:11:53 IST" name="connectingServer" finished-at="2025-11-29T15:11:53 IST" duration-ms="19" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[server connected successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- connectingServer -->
-        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:23 IST" name="connectingDatabase" finished-at="2025-11-16T14:00:23 IST" duration-ms="2" status="PASS">
+        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:11:53 IST" name="connectingDatabase" finished-at="2025-11-29T15:11:53 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[database connected successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- connectingDatabase -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:23 IST" name="setUp" finished-at="2025-11-16T14:00:31 IST" duration-ms="7205" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:11:53 IST" name="setUp" finished-at="2025-11-29T15:11:58 IST" duration-ms="4760" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[✅ chrome launched sucessfully]]>
             </line>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="register()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:31 IST" name="register" finished-at="2025-11-16T14:00:31 IST" duration-ms="27" status="PASS">
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:11:59 IST" name="register" data-provider="RegisterData" finished-at="2025-11-29T15:12:03 IST" duration-ms="3870" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Aarav]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sharma]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[aarav.sharma@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[P@ssword123]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
-            <line>
-              <![CDATA[test script executed sucessfully]]>
-            </line>
           </reporter-output>
         </test-method> <!-- register -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:31 IST" name="tearDown" finished-at="2025-11-16T14:00:31 IST" duration-ms="376" status="PASS">
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:03 IST" name="register" data-provider="RegisterData" finished-at="2025-11-29T15:12:07 IST" duration-ms="3770" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Bela]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Verma]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[bela.verma@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[SecurePwd456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:07 IST" name="register" data-provider="RegisterData" finished-at="2025-11-29T15:12:11 IST" duration-ms="3814" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chirag]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Gupta]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[chirag.gupta@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[MySecret789!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:11 IST" name="register" data-provider="RegisterData" finished-at="2025-11-29T15:12:14 IST" duration-ms="3809" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Dia]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Singh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[dia.singh@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[AlphaBeta001]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:14 IST" name="register" data-provider="RegisterData" finished-at="2025-11-29T15:12:18 IST" duration-ms="3855" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Eshan]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Mehta]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[eshan.mehta@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[CoderXYZ$]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:18 IST" name="register" data-provider="RegisterData" finished-at="2025-11-29T15:12:22 IST" duration-ms="3950" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Fariha]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Khan]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[fariha.khan@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[TestAcct2025]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:22 IST" name="register" data-provider="RegisterData" finished-at="2025-11-29T15:12:26 IST" duration-ms="4009" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Gaurav]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Reddy]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[gaurav.reddy@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[StrongWd#12]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:26 IST" name="register" data-provider="RegisterData" finished-at="2025-11-29T15:12:30 IST" duration-ms="4030" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Hansa]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Pillai]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[hansa.pillai@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[G00dPass22]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:30 IST" name="register" data-provider="RegisterData" finished-at="2025-11-29T15:12:35 IST" duration-ms="4451" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Inder]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Jain]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[inder.jain@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[L0g!nHere]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:35 IST" name="register" data-provider="RegisterData" finished-at="2025-11-29T15:12:39 IST" duration-ms="4001" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Jia]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Patel]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[jia.patel@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[NewUser@99]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:39 IST" name="tearDown" finished-at="2025-11-29T15:12:39 IST" duration-ms="460" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[✅Browser closed sucessfully]]>
             </line>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="closingDatabase()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:31 IST" name="closingDatabase" finished-at="2025-11-16T14:00:31 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="closingDatabase()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:39 IST" name="closingDatabase" finished-at="2025-11-29T15:12:39 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[database closed successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- closingDatabase -->
-        <test-method is-config="true" signature="closingServer()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest@6fa51cd4]" started-at="2025-11-16T14:00:31 IST" name="closingServer" finished-at="2025-11-16T14:00:31 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="closingServer()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterTest3@247310d0]" started-at="2025-11-29T15:12:39 IST" name="closingServer" finished-at="2025-11-29T15:12:39 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[server closed successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- closingServer -->
-      </class> <!-- com.Ecommerce.RegisterFunctionality.RegisterTest -->
+      </class> <!-- com.Ecommerce.RegisterFunctionality.RegisterTest3 -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

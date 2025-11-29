@@ -1,0 +1,24 @@
+package com.Ecommerce.RegisterFunctionality;
+
+import java.io.IOException;
+
+import org.apache.poi.EncryptedDocumentException;
+import org.testng.annotations.Test;
+import com.Ecommerce.GenericLib.BaseTest;
+import com.Ecommerce.ObjectRepository.LandingPage;
+import com.Ecommerce.ObjectRepository.RegisterPage;
+
+public class RegisterTest extends BaseTest {
+
+	@Test
+	public void register() throws InterruptedException, EncryptedDocumentException, IOException {
+
+	
+		LandingPage lp = new LandingPage(driver);
+		lp.getRegisterLink().click();
+		RegisterPage rp = new RegisterPage(driver);
+		rp.automateRegisterFunctionality(firstName, lastName, email, password);
+
+	}
+
+}

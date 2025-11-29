@@ -10,12 +10,11 @@ public class WebDriverUtility {
 		driver.manage().window().maximize();
 	}
 
-	public void implicitWait(WebDriver driver,long seconds) {
+	public void implicitWait(WebDriver driver, long seconds) {
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(seconds));
 	}
-	
-	public void launch(WebDriver driver,String url)
-	{
+
+	public void launch(WebDriver driver, String url) {
 		driver.get(url);
 	}
 

@@ -16,7 +16,8 @@ public class BaseTest implements IAutoConstant {
 
 	public FileUtility f = new FileUtility();
 	public WebDriverUtility w = new WebDriverUtility();
-	WebDriver driver;
+	public ExcelUtility e = new ExcelUtility();
+	public WebDriver driver;
 
 	@BeforeSuite
 	public void connectingServer() {

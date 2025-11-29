@@ -1,0 +1,18 @@
+package com.Ecommerce.RegisterFunctionality;
+
+import org.testng.annotations.Test;
+import com.Ecommerce.GenericLib.BaseTest;
+import com.Ecommerce.ObjectRepository.LandingPage;
+
+public class RegisterTest extends BaseTest {
+
+	@Test
+	public void register() throws InterruptedException {
+
+		LandingPage lp = new LandingPage(driver);
+		lp.getRegisterLink().click();
+	
+
+	}
+
+}

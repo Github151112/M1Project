@@ -1,0 +1,37 @@
+package com.Ecommerce.AddToCartFunctionality;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class AutomateCricbuzz {
+	
+	public static void main(String[] args) throws InterruptedException {
+		
+		WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
+		driver.get("https://www.cricbuzz.com/");
+		
+		Thread.sleep(2000);
+		//1st way
+		driver.switchTo().frame(0);
+		//2nd way
+		driver.switchTo().frame("google_ads_iframe_/1024780/Desktop_new/MPU1/Home_0");
+		//3rd way
+		driver.switchTo().frame(driver.findElement(By.xpath("//iframe[@title='3rd party ad content']")));
+		
+	
+		driver.findElement(By.id("aw0")).click();
+		
+		driver.switchTo().parentFrame();
+		
+		driver.switchTo().defaultContent();
+			
+		driver.findElement(By.xpath("//a[@title='Live Cricket Score']")).click();
+	}
+	
+
+}
