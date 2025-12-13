@@ -9,4 +9,5 @@ public interface IAutoConstant {
 	String BROWSER = "browser";
 	int TIMESECONDS = 20;
 	String URL  = "url";
+	String LOGINSHEET = "LoginData";
 }

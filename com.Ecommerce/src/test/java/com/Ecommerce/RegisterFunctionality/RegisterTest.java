@@ -9,7 +9,6 @@ import com.Ecommerce.ObjectRepository.LandingPage;
 import com.Ecommerce.ObjectRepository.RegisterPage;
 
 public class RegisterTest extends BaseTest {
-
 	@Test
 	public void register() throws InterruptedException, EncryptedDocumentException, IOException {
 
@@ -21,7 +20,5 @@ public class RegisterTest extends BaseTest {
 		lp.getRegisterLink().click();
 		RegisterPage rp = new RegisterPage(driver);
 		rp.automateRegisterFunctionality(firstName, lastName, email, password);
-
 	}
-
 }

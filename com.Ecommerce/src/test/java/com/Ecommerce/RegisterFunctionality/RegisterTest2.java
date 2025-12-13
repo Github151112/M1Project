@@ -18,17 +18,17 @@ public class RegisterTest2 extends BaseTest {
 
 		data[0][0] = "anjali";
 		data[0][1] = "jha";
-		data[0][2] = "anjasdfgvbsdfgblijha48155@gmail.com";
+		data[0][2] = "anjlkjhbgvcasdfgvbsdfgblijha48155@gmail.com";
 		data[0][3] = "123456";
 
 		data[1][0] = "ashwini";
 		data[1][1] = "bhardwaj";
-		data[1][2] = "ashwsdfvini48155@gmail.com";
+		data[1][2] = "ashwikjuhygfdsdfvini48155@gmail.com";
 		data[1][3] = "123456";
 
 		data[2][0] = "himani";
 		data[2][1] = "dhas";
-		data[2][2] = "himanswdfidokijuh48155@gmail.com";
+		data[2][2] = "himanpoijuhygfswdfidokijuh48155@gmail.com";
 		data[2][3] = "123456";
 
 		return data;

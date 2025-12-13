@@ -27,6 +27,8 @@ public class RegisterTest3 extends BaseTest {
 		RegisterPage rp = new RegisterPage(driver);
 		rp.automateRegisterFunctionality(firstName, lastName, email, password);
 		lp.getLogoutLink().click();
+		
+		
 
 	}
 
