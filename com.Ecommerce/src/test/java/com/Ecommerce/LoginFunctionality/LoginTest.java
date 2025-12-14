@@ -1,11 +1,9 @@
 package com.Ecommerce.LoginFunctionality;
 
 import java.io.IOException;
-
 import org.apache.poi.EncryptedDocumentException;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
-
 import com.Ecommerce.GenericLib.BaseTest;
 import com.Ecommerce.ObjectRepository.LandingPage;
 import com.Ecommerce.ObjectRepository.LoginPage;

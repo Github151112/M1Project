@@ -11,6 +11,7 @@ import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Parameters;
 
 public class BaseTest implements IAutoConstant {
 
@@ -29,9 +30,10 @@ public class BaseTest implements IAutoConstant {
 		Reporter.log("database connected successfully✅", true);
 	}
 
+	@Parameters("browser")
 	@BeforeClass
-	public void setUp() {
-		String browser = f.readDataFromProperty(PROPPATH, BROWSER);
+	public void setUp(String browser) {
+		//String browser = f.readDataFromProperty(PROPPATH, BROWSER);
 		Reporter.log("✅ " + browser + " launched sucessfully", true);
 		String url = f.readDataFromProperty(PROPPATH, URL);
 		switch (browser) {
@@ -51,6 +53,7 @@ public class BaseTest implements IAutoConstant {
 		w.implicitWait(driver, TIMESECONDS);
 		w.launch(driver, url);
 	}
+	
 
 	@AfterClass
 	public void tearDown() {

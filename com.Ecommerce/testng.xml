@@ -3,9 +3,7 @@
 <suite name="Suite">
 	<test thread-count="5" name="Test">
 		<classes>
-			<class name="com.Ecommerce.RegisterFunctionality.RegisterTest" />
 			<class name="com.Ecommerce.RegisterFunctionality.RegisterTest2" />
-			<class name="com.Ecommerce.RegisterFunctionality.RegisterTest3" />
 			<class name="com.Ecommerce.LoginFunctionality.LoginTest" />
 			<class name="com.Ecommerce.AddToCartFunctionality.AddToCartTest" />
 			<class name="com.Ecommerce.TestScript.EndToEndFlowTest" />
