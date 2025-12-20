@@ -18,23 +18,23 @@ public class RegisterTest2 extends BaseTest {
 
 		data[0][0] = "anjali";
 		data[0][1] = "jha";
-		data[0][2] = "anjljhokikjhbgvcasdfgvbsdfgblijha48155@gmail.com";
+		data[0][2] = "anjljhdfvgbokikjhbgvcasdfgvbsdfgblijha48155@gmail.com";
 		data[0][3] = "123456";
 
 		data[1][0] = "ashwini";
 		data[1][1] = "bhardwaj";
-		data[1][2] = "ashwokijhgkijikjuhygfdsdfvini48155@gmail.com";
+		data[1][2] = "ashwokijhdfgvbgkijikjuhygfdsdfvini48155@gmail.com";
 		data[1][3] = "123456";
 
 		data[2][0] = "himani";
 		data[2][1] = "dhas";
-		data[2][2] = "himaiuhygfniuypoijuhygfswdfidokijuh48155@gmail.com";
+		data[2][2] = "himaiufvghygfniuypoijuhygfswdfidokijuh48155@gmail.com";
 		data[2][3] = "123456";
 
 		return data;
 	}
 
-	@Test(dataProvider = "RegisterData")
+	@Test(dataProvider = "RegisterData",groups = {"ST","RT"})
 	public void register(String firstName, String lastName, String email, String password)
 			throws InterruptedException, EncryptedDocumentException, IOException {
 

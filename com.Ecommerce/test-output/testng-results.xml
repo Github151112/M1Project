@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
     <line>
       <![CDATA[server connected successfully✅]]>
@@ -17,46 +17,29 @@
       <![CDATA[database closed successfully✅]]>
     </line>
     <line>
-      <![CDATA[database connected successfully✅]]>
-    </line>
-    <line>
-      <![CDATA[✅ firefox launched sucessfully]]>
-    </line>
-    <line>
-      <![CDATA[✅Browser closed sucessfully]]>
-    </line>
-    <line>
-      <![CDATA[database closed successfully✅]]>
-    </line>
-    <line>
-      <![CDATA[database connected successfully✅]]>
-    </line>
-    <line>
-      <![CDATA[✅ edge launched sucessfully]]>
-    </line>
-    <line>
-      <![CDATA[✅Browser closed sucessfully]]>
-    </line>
-    <line>
-      <![CDATA[database closed successfully✅]]>
-    </line>
-    <line>
       <![CDATA[server closed successfully✅]]>
     </line>
   </reporter-output>
-  <suite started-at="2025-12-14T13:57:35 IST" name="Suite" finished-at="2025-12-14T13:58:04 IST" duration-ms="28859">
+  <suite started-at="2025-12-20T16:41:35 IST" name="Default suite" finished-at="2025-12-20T16:41:50 IST" duration-ms="15227">
     <groups>
     </groups>
-    <test started-at="2025-12-14T13:57:35 IST" name="ChromeTest" finished-at="2025-12-14T13:57:43 IST" duration-ms="8057">
-      <class name="com.Ecommerce.LoginFunctionality.LoginTest">
-        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@76494737]" started-at="2025-12-14T13:57:35 IST" name="connectingDatabase" finished-at="2025-12-14T13:57:35 IST" duration-ms="2" status="PASS">
+    <test started-at="2025-12-20T16:41:35 IST" name="Default test" finished-at="2025-12-20T16:41:50 IST" duration-ms="15227">
+      <class name="com.Ecommerce.AddToCartFunctionality.HandlingDropdown">
+        <test-method is-config="true" signature="connectingServer()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:35 IST" name="connectingServer" finished-at="2025-12-20T16:41:35 IST" duration-ms="49" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[server connected successfully✅]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectingServer -->
+        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:35 IST" name="connectingDatabase" finished-at="2025-12-20T16:41:35 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[database connected successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- connectingDatabase -->
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@76494737]" started-at="2025-12-14T13:57:35 IST" name="setUp" finished-at="2025-12-14T13:57:39 IST" duration-ms="4637" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:35 IST" name="setUp" finished-at="2025-12-20T16:41:42 IST" duration-ms="6742" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -70,161 +53,32 @@
             </line>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginFunctionality(java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@76494737]" started-at="2025-12-14T13:57:40 IST" name="loginFunctionality" data-provider="loginData" finished-at="2025-12-14T13:57:42 IST" duration-ms="1977" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[aarav.sharma@example.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[P@ssword123]]>
-              </value>
-            </param>
-          </params>
+        <test-method signature="dropdown()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:42 IST" name="dropdown" finished-at="2025-12-20T16:41:50 IST" duration-ms="8053" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- loginFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@76494737]" started-at="2025-12-14T13:57:42 IST" name="tearDown" finished-at="2025-12-14T13:57:43 IST" duration-ms="302" status="PASS">
+        </test-method> <!-- dropdown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:50 IST" name="tearDown" finished-at="2025-12-20T16:41:50 IST" duration-ms="316" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[✅Browser closed sucessfully]]>
             </line>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="closingDatabase()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@76494737]" started-at="2025-12-14T13:57:43 IST" name="closingDatabase" finished-at="2025-12-14T13:57:43 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="closingDatabase()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:50 IST" name="closingDatabase" finished-at="2025-12-20T16:41:50 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[database closed successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- closingDatabase -->
-      </class> <!-- com.Ecommerce.LoginFunctionality.LoginTest -->
-    </test> <!-- ChromeTest -->
-    <test started-at="2025-12-14T13:57:43 IST" name="FirefoxTest" finished-at="2025-12-14T13:57:55 IST" duration-ms="12021">
-      <class name="com.Ecommerce.LoginFunctionality.LoginTest">
-        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@3ad83a66]" started-at="2025-12-14T13:57:43 IST" name="connectingDatabase" finished-at="2025-12-14T13:57:43 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-            <line>
-              <![CDATA[database connected successfully✅]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- connectingDatabase -->
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@3ad83a66]" started-at="2025-12-14T13:57:43 IST" name="setUp" finished-at="2025-12-14T13:57:51 IST" duration-ms="8090" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[firefox]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-            <line>
-              <![CDATA[✅ firefox launched sucessfully]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="loginFunctionality(java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@3ad83a66]" started-at="2025-12-14T13:57:51 IST" name="loginFunctionality" data-provider="loginData" finished-at="2025-12-14T13:57:53 IST" duration-ms="1779" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[aarav.sharma@example.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[P@ssword123]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@3ad83a66]" started-at="2025-12-14T13:57:53 IST" name="tearDown" finished-at="2025-12-14T13:57:55 IST" duration-ms="2028" status="PASS">
-          <reporter-output>
-            <line>
-              <![CDATA[✅Browser closed sucessfully]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="closingDatabase()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@3ad83a66]" started-at="2025-12-14T13:57:55 IST" name="closingDatabase" finished-at="2025-12-14T13:57:55 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-            <line>
-              <![CDATA[database closed successfully✅]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- closingDatabase -->
-      </class> <!-- com.Ecommerce.LoginFunctionality.LoginTest -->
-    </test> <!-- FirefoxTest -->
-    <test started-at="2025-12-14T13:57:55 IST" name="EdgeTest" finished-at="2025-12-14T13:58:04 IST" duration-ms="8729">
-      <class name="com.Ecommerce.LoginFunctionality.LoginTest">
-        <test-method is-config="true" signature="connectingServer()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@17bffc17]" started-at="2025-12-14T13:57:35 IST" name="connectingServer" finished-at="2025-12-14T13:57:35 IST" duration-ms="20" status="PASS">
-          <reporter-output>
-            <line>
-              <![CDATA[server connected successfully✅]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- connectingServer -->
-        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@17bffc17]" started-at="2025-12-14T13:57:55 IST" name="connectingDatabase" finished-at="2025-12-14T13:57:55 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-            <line>
-              <![CDATA[database connected successfully✅]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- connectingDatabase -->
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@17bffc17]" started-at="2025-12-14T13:57:55 IST" name="setUp" finished-at="2025-12-14T13:58:01 IST" duration-ms="6407" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[edge]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-            <line>
-              <![CDATA[✅ edge launched sucessfully]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="loginFunctionality(java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@17bffc17]" started-at="2025-12-14T13:58:01 IST" name="loginFunctionality" data-provider="loginData" finished-at="2025-12-14T13:58:03 IST" duration-ms="1874" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[aarav.sharma@example.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[P@ssword123]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@17bffc17]" started-at="2025-12-14T13:58:03 IST" name="tearDown" finished-at="2025-12-14T13:58:04 IST" duration-ms="330" status="PASS">
-          <reporter-output>
-            <line>
-              <![CDATA[✅Browser closed sucessfully]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="closingDatabase()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@17bffc17]" started-at="2025-12-14T13:58:04 IST" name="closingDatabase" finished-at="2025-12-14T13:58:04 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-            <line>
-              <![CDATA[database closed successfully✅]]>
-            </line>
-          </reporter-output>
-        </test-method> <!-- closingDatabase -->
-        <test-method is-config="true" signature="closingServer()[pri:0, instance:com.Ecommerce.LoginFunctionality.LoginTest@17bffc17]" started-at="2025-12-14T13:58:04 IST" name="closingServer" finished-at="2025-12-14T13:58:04 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="closingServer()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:50 IST" name="closingServer" finished-at="2025-12-20T16:41:50 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[server closed successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- closingServer -->
-      </class> <!-- com.Ecommerce.LoginFunctionality.LoginTest -->
-    </test> <!-- EdgeTest -->
-  </suite> <!-- Suite -->
+      </class> <!-- com.Ecommerce.AddToCartFunctionality.HandlingDropdown -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

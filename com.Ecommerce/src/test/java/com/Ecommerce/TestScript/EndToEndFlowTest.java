@@ -19,7 +19,7 @@ public class EndToEndFlowTest extends BaseTest {
 		return e.readAllData(EXCELPATH, LOGINSHEET);
 	}
 
-	@Test(dataProvider = "loginData")
+	@Test(dataProvider = "loginData",groups = "SST")
 	public void endTOEndFlow(String username, String password) {
 		LandingPage lp = new LandingPage(driver);
 		lp.getLoginLink().click();

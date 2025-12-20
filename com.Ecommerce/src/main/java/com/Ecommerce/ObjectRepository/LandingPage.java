@@ -18,6 +18,18 @@ public class LandingPage extends BaseClass {
 
 	@FindBy(linkText = "Log out")
 	private WebElement logoutLink;
+	
+	
+	@FindBy(xpath = "//div[@class='header-menu']//a[@href='/books']")
+	private  WebElement booksLink;
+
+	public WebElement getBooksLink() {
+		return booksLink;
+	}
+
+	public WebElement getShoppingCartLink() {
+		return shoppingCartLink;
+	}
 
 	@FindBy(xpath = "//a[text()='14.1-inch Laptop']/ancestor::div[@class='product-item']/descendant::input[@value='Add to cart']")
 	private WebElement product;

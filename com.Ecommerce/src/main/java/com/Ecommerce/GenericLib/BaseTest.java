@@ -11,6 +11,7 @@ import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Optional;
 import org.testng.annotations.Parameters;
 
 public class BaseTest implements IAutoConstant {
@@ -18,21 +19,21 @@ public class BaseTest implements IAutoConstant {
 	public FileUtility f = new FileUtility();
 	public WebDriverUtility w = new WebDriverUtility();
 	public ExcelUtility e = new ExcelUtility();
-	public WebDriver driver;
+	public static WebDriver driver;
 
-	@BeforeSuite
+	@BeforeSuite(alwaysRun = true)
 	public void connectingServer() {
 		Reporter.log("server connected successfully✅", true);
 	}
 
-	@BeforeTest
+	@BeforeTest(alwaysRun = true)
 	public void connectingDatabase() {
 		Reporter.log("database connected successfully✅", true);
 	}
 
 	@Parameters("browser")
-	@BeforeClass
-	public void setUp(String browser) {
+	@BeforeClass(alwaysRun = true)
+	public void setUp(@Optional("chrome") String browser) {
 		//String browser = f.readDataFromProperty(PROPPATH, BROWSER);
 		Reporter.log("✅ " + browser + " launched sucessfully", true);
 		String url = f.readDataFromProperty(PROPPATH, URL);
@@ -55,18 +56,18 @@ public class BaseTest implements IAutoConstant {
 	}
 	
 
-	@AfterClass
+	@AfterClass(alwaysRun = true)
 	public void tearDown() {
 		driver.quit();
 		Reporter.log("✅Browser closed sucessfully", true);
 	}
 
-	@AfterTest
+	@AfterTest(alwaysRun = true)
 	public void closingDatabase() {
 		Reporter.log("database closed successfully✅", true);
 	}
 
-	@AfterSuite
+	@AfterSuite(alwaysRun = true)
 	public void closingServer() {
 		Reporter.log("server closed successfully✅", true);
 	}

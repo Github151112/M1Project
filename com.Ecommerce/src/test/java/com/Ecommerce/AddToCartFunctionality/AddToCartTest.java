@@ -7,7 +7,7 @@ import com.Ecommerce.ObjectRepository.LandingPage;
 
 public class AddToCartTest extends BaseTest {
 
-	@Test
+	@Test(groups = {"IT"})
 	public void addToCart() throws InterruptedException {
 		
 		LandingPage lp = new LandingPage(driver);
