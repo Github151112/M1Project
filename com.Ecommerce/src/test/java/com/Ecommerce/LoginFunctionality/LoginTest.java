@@ -28,7 +28,7 @@ public class LoginTest extends BaseTest {
 		lp.getLoginLink().click();
 		//Assert.assertEquals(driver.getTitle(), "Demo Web Shop. Login");
 		SoftAssert s = new SoftAssert();
-		s.assertEquals(driver.getTitle(), "Demo Web Shop. Logi");
+		s.assertEquals(driver.getTitle(), "Demo Web Shop. Login");
 		LoginPage ll = new LoginPage(driver);
 		ll.loginFunctionality(username, password);
 		Assert.assertEquals(lp.getLogoutLink().isDisplayed(), true);
