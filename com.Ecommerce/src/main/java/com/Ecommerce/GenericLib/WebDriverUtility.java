@@ -3,6 +3,7 @@ package com.Ecommerce.GenericLib;
 import java.time.Duration;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
+import java.util.Random;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -32,10 +33,15 @@ public class WebDriverUtility {
 		Select s = new Select(element);
 		s.selectByVisibleText(visibleText);
 	}
-	
+
 	public void selectByValue(WebElement element, String value) {
 		Select s = new Select(element);
 		s.selectByValue(value);
+	}
+
+	public static int getRandomNo() {
+		Random r = new Random();
+		return r.nextInt(10000);
 	}
 
 }

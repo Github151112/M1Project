@@ -3,17 +3,17 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.Ecommerce.LoginFunctionality.LoginTest">
+      <class name="com.Ecommerce.RegisterFunctionality.RegisterMutipleTest">
         <methods>
           <include name="closingDatabase"/>
-          <include name="loginFunctionality1" invocation-numbers="0"/>
           <include name="connectingDatabase"/>
           <include name="tearDown"/>
           <include name="setUp"/>
           <include name="closingServer"/>
           <include name="connectingServer"/>
+          <include name="register" invocation-numbers="0 1 2"/>
         </methods>
-      </class> <!-- com.Ecommerce.LoginFunctionality.LoginTest -->
+      </class> <!-- com.Ecommerce.RegisterFunctionality.RegisterMutipleTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
     <line>
       <![CDATA[server connected successfully✅]]>
@@ -20,26 +20,32 @@
       <![CDATA[server closed successfully✅]]>
     </line>
   </reporter-output>
-  <suite started-at="2025-12-20T16:41:35 IST" name="Default suite" finished-at="2025-12-20T16:41:50 IST" duration-ms="15227">
+  <suite started-at="2026-01-10T15:18:06 IST" name="Default suite" finished-at="2026-01-10T15:18:23 IST" duration-ms="16936">
     <groups>
+      <group name="ST">
+        <method signature="RegisterMutipleTest.register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" name="register" class="com.Ecommerce.RegisterFunctionality.RegisterMutipleTest"/>
+      </group> <!-- ST -->
+      <group name="RT">
+        <method signature="RegisterMutipleTest.register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" name="register" class="com.Ecommerce.RegisterFunctionality.RegisterMutipleTest"/>
+      </group> <!-- RT -->
     </groups>
-    <test started-at="2025-12-20T16:41:35 IST" name="Default test" finished-at="2025-12-20T16:41:50 IST" duration-ms="15227">
-      <class name="com.Ecommerce.AddToCartFunctionality.HandlingDropdown">
-        <test-method is-config="true" signature="connectingServer()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:35 IST" name="connectingServer" finished-at="2025-12-20T16:41:35 IST" duration-ms="49" status="PASS">
+    <test started-at="2026-01-10T15:18:06 IST" name="Default test" finished-at="2026-01-10T15:18:23 IST" duration-ms="16936">
+      <class name="com.Ecommerce.RegisterFunctionality.RegisterMutipleTest">
+        <test-method is-config="true" signature="connectingServer()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" started-at="2026-01-10T15:18:06 IST" name="connectingServer" finished-at="2026-01-10T15:18:06 IST" duration-ms="21" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[server connected successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- connectingServer -->
-        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:35 IST" name="connectingDatabase" finished-at="2025-12-20T16:41:35 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" started-at="2026-01-10T15:18:06 IST" name="connectingDatabase" finished-at="2026-01-10T15:18:06 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[database connected successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- connectingDatabase -->
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:35 IST" name="setUp" finished-at="2025-12-20T16:41:42 IST" duration-ms="6742" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" started-at="2026-01-10T15:18:06 IST" name="setUp" finished-at="2026-01-10T15:18:12 IST" duration-ms="5723" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -53,32 +59,106 @@
             </line>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="dropdown()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:42 IST" name="dropdown" finished-at="2025-12-20T16:41:50 IST" duration-ms="8053" status="PASS">
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" started-at="2026-01-10T15:18:12 IST" name="register" data-provider="RegisterData" finished-at="2026-01-10T15:18:16 IST" duration-ms="3543" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[anjali]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[jha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[anjali6958@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- dropdown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:50 IST" name="tearDown" finished-at="2025-12-20T16:41:50 IST" duration-ms="316" status="PASS">
+        </test-method> <!-- register -->
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" started-at="2026-01-10T15:18:16 IST" name="register" data-provider="RegisterData" finished-at="2026-01-10T15:18:19 IST" duration-ms="3707" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ashwini]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[bhardwaj]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[ashwini8911@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" started-at="2026-01-10T15:18:19 IST" name="register" data-provider="RegisterData" finished-at="2026-01-10T15:18:23 IST" duration-ms="3536" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[himani]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dhas]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[himani1871@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" started-at="2026-01-10T15:18:23 IST" name="tearDown" finished-at="2026-01-10T15:18:23 IST" duration-ms="312" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[✅Browser closed sucessfully]]>
             </line>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="closingDatabase()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:50 IST" name="closingDatabase" finished-at="2025-12-20T16:41:50 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="closingDatabase()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" started-at="2026-01-10T15:18:23 IST" name="closingDatabase" finished-at="2026-01-10T15:18:23 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[database closed successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- closingDatabase -->
-        <test-method is-config="true" signature="closingServer()[pri:0, instance:com.Ecommerce.AddToCartFunctionality.HandlingDropdown@1a75e76a]" started-at="2025-12-20T16:41:50 IST" name="closingServer" finished-at="2025-12-20T16:41:50 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="closingServer()[pri:0, instance:com.Ecommerce.RegisterFunctionality.RegisterMutipleTest@4d1c005e]" started-at="2026-01-10T15:18:23 IST" name="closingServer" finished-at="2026-01-10T15:18:23 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[server closed successfully✅]]>
             </line>
           </reporter-output>
         </test-method> <!-- closingServer -->
-      </class> <!-- com.Ecommerce.AddToCartFunctionality.HandlingDropdown -->
+      </class> <!-- com.Ecommerce.RegisterFunctionality.RegisterMutipleTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

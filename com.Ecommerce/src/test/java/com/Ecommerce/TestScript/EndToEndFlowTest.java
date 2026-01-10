@@ -20,12 +20,14 @@ public class EndToEndFlowTest extends BaseTest {
 	}
 
 	@Test(dataProvider = "loginData",groups = "SST")
-	public void endTOEndFlow(String username, String password) {
+	public void endTOEndFlow(String username, String password) throws InterruptedException {
 		LandingPage lp = new LandingPage(driver);
 		lp.getLoginLink().click();
 		LoginPage ll = new LoginPage(driver);
 		ll.loginFunctionality(username, password);
+		Thread.sleep(2000);
 		lp.getProduct().click();
+		Thread.sleep(2000);
 		lp.getShoppingCart().click();
 		ShoppingCartPage scp = new ShoppingCartPage(driver);
 		scp.getTermsAndServiceCheckBox().click();
